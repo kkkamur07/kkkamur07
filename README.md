@@ -5,7 +5,7 @@
 
 ## About me
 
-Builder still figuring out his path. **M.Sc. Statistics and Data Science** (LMU Munich) and **M.Sc. Management and Technology** (TU Munich). I want to work at the cutting edge and eventually build my own organization to solve pressing fundamental problems.
+Builder still figuring out his path. **Visting Student ( EE and CS ) @ Stanford**,  **M.Sc. Statistics and Data Science** (LMU Munich) and **M.Sc. Management and Technology** (TU Munich). I want to work at the cutting edge and eventually build my own organization to solve pressing fundamental problems.
 
 *Okay, this is me programming*, mostly with agents, and sometimes with whatever they hand back.
 
